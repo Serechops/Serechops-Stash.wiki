@@ -66,3 +66,8 @@ player.vr.init();
 
 // Play the video
 player.play();
+```
+
+### Explanation
+
+In this example, the videojsVR function is imported from the videojs-vr module, and a new instance of the VR plugin is created with custom options. The VR plugin is then added to a Video.js player instance, and the player media information is set with the projection type. Finally, the VR environment is initialized, and the video playback is started.
