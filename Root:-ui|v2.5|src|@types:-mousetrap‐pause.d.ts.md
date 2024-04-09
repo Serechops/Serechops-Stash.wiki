@@ -35,3 +35,8 @@ extendedMousetrap.pause();
 
 // Unpause all keyboard shortcuts
 extendedMousetrap.unpause();
+```
+
+### Explanation:
+
+In this example, the mousetrap-pause module is used to extend the functionality of the mousetrap library. Keyboard shortcuts can be paused and resumed dynamically to control user interaction during certain application states.
