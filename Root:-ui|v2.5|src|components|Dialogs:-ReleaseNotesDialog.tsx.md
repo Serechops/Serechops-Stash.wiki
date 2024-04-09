@@ -62,5 +62,7 @@ export const ReleaseNotesDialog: React.FC<IReleaseNotesDialog> = ({
 export default ReleaseNotesDialog;
 ```
 
-### Explanation: This example illustrates the ReleaseNotesDialog component, which displays release notes in a modal dialog. Users can view the release notes for different versions and close the dialog when finished.
+### Explanation: 
+
+This example illustrates the ReleaseNotesDialog component, which displays release notes in a modal dialog. Users can view the release notes for different versions and close the dialog when finished.
 
