@@ -70,7 +70,7 @@ export const GalleryPage: React.FC<IProps> = ({ gallery }) => {
   );
 };
 ```
-### Explanation:
+### Explanation
 
 1. Added Tab:
 * Added a new tab for displaying comments related to the gallery.
