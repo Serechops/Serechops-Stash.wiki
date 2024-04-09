@@ -1,4 +1,4 @@
-### main.go
+## `main.go`
 
 This Go file contains the main entry point of a program designed to calculate the perceptual hash (phash) of video files. Here's how it works:
 
