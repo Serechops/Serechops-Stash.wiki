@@ -36,3 +36,8 @@ const removed = Html5DashJS.removeHook("beforeinitialize", customBeforeInitializ
 
 // Log whether the hook was successfully removed
 console.log("Hook removed:", removed);
+```
+
+### Explanation:
+
+In this example, the Html5DashJS class from the videojs-contrib-dash module is imported. Custom functions are hooked into the 'beforeinitialize' lifecycle using the hook method. The hooks method is then used to retrieve all hooks for the 'beforeinitialize' lifecycle, and the removeHook method is used to remove a specific hook.
