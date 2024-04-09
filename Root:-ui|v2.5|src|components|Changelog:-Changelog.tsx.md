@@ -71,3 +71,8 @@ const Changelog: React.FC = () => {
 };
 
 export default Changelog;
+```
+
+### Explanation
+
+In this example, the Changelog component fetches changelog data from local storage, then maps over an array of release data to render each version entry along with its corresponding markdown content using the Version and MarkdownPage components.
