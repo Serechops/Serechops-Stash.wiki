@@ -33,3 +33,8 @@ player.abLoopPlugin = abLoopPlugin(window, player);
 player.abLoopPlugin.setOptions(options);
 
 player.play(); // Start playback with A-B loop configured
+```
+
+### Explanation:
+
+In this example, the videojs-abloop plugin is imported and used to set up A-B loop playback on a Video.js player instance. The setOptions method is called to configure the loop with the specified options, and then the player starts playback.
