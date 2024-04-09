@@ -61,3 +61,8 @@ parser.parse(webvttData);
 
 // Flush the parser
 parser.flush();
+```
+
+### Explanation
+
+In this example, a new parser instance is created, and callbacks are set up to handle cues, regions, and parsing errors. The WebVTT data is then parsed using the parse() method, and the parser is flushed when parsing is complete.
