@@ -20,3 +20,8 @@ const inputString = "hello world hello";
 const replacedString = replaceAll(inputString, "hello", "hi");
 
 console.log(replacedString); // Output: "hi world hi"
+```
+
+### Explanation:
+
+In this example, the replaceAll function from the string.prototype.replaceall module is used to replace all occurrences of the substring "hello" with "hi" in the input string.
