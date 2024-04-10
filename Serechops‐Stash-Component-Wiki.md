@@ -22,3 +22,13 @@
 4. [videojs‐contrib‐dash.d.ts](https://github.com/Serechops/Serechops-Stash/wiki/Root:-ui%7Cv2.5%7Csrc%7C@types:-videojs%E2%80%90contrib%E2%80%90dash.d.ts)
 5. [videojs‐vr.d.ts](https://github.com/Serechops/Serechops-Stash/wiki/Root:-ui%7Cv2.5%7Csrc%7C@types:-videojs%E2%80%90vr.d.ts)
 6. [videojs‐vtt.d.ts](https://github.com/Serechops/Serechops-Stash/wiki/Root:-ui%7Cv2.5%7Csrc%7C@types:-videojs%E2%80%90vtt.d.ts)
+
+#### `stash-dev/ui/v2.5/src/components/Changelog`
+1. [Changelog.tsx](https://github.com/Serechops/Serechops-Stash/wiki/Root:-ui%7Cv2.5%7Csrc%7Ccomponents%7CChangelog:-Changelog.tsx)
+2. [Version.tsx](https://github.com/Serechops/Serechops-Stash/wiki/Root:-ui%7Cv2.5%7Csrc%7Ccomponents%7CChangelog:-Version.tsx)
+
+#### `stash-dev/ui/v2.5/src/components/Dialogs`
+1. [constants.ts](https://github.com/Serechops/Serechops-Stash/wiki/Root:-ui%7Cv2.5%7Csrc%7Ccomponents%7CDialogs%7CIdentifyDialog:-constants.ts)
+2. [FieldOptions.tsx](https://github.com/Serechops/Serechops-Stash/wiki/Root:-ui%7Cv2.5%7Csrc%7Ccomponents%7CDialogs%7CIdentifyDialog:-FieldOptions.tsx)
+3. [GenerateDialog.tsx](https://github.com/Serechops/Serechops-Stash/wiki/Root:-ui%7Cv2.5%7Csrc%7Ccomponents%7CDialogs:-GenerateDialog.tsx)
+4. [ReleaseNotesDialog.tsx](https://github.com/Serechops/Serechops-Stash/wiki/Root:-ui%7Cv2.5%7Csrc%7Ccomponents%7CDialogs:-ReleaseNotesDialog.tsx)
