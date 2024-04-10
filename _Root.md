@@ -1,0 +1,1 @@
+This represent the `stash-dev` root folder.
