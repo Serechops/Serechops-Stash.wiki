@@ -1,31 +1,65 @@
 ## `GalleryImagesPanel.tsx`
 
-- **Props**:
-  - `active`: A boolean indicating whether the gallery panel is active or not.
-  - `gallery`: An object containing data about the gallery.
+The `GalleryImagesPanel.tsx` file contains a React functional component `GalleryImagesPanel` responsible for displaying a panel of images associated with a gallery. Here's a breakdown of its structure and functionality:
 
-- **Functionality**:
-  - The component renders an `ImageList` component which displays a list of images related to the gallery.
-  - It provides functionality to filter images based on the current gallery.
-  - When images are selected, it allows removing them from the gallery.
+1. **Component Props**:
+   - `active`: Indicates whether the panel is active or not.
+   - `gallery`: Contains data of the gallery associated with the images.
 
-- **Components Used**:
-  - `ImageList`: This component displays a list of images and provides various functionalities like filtering, sorting, and performing operations on selected images.
-  
-- **Hooks Used**:
-  - `useToast`: This hook provides functionality to show toast notifications.
-  - `useIntl`: This hook provides access to internationalization features, allowing the component to display messages in different languages.
+2. **Initialization**:
+   - Imports necessary dependencies and hooks such as `React`, `useIntl`, `useToast`, etc.
 
-- **Functions**:
-  - `filterHook`: This function modifies the filter criteria to include the current gallery, ensuring that only images related to the gallery are displayed.
-  - `removeImages`: This function handles the removal of selected images from the gallery. It sends a mutation to remove the images and displays toast notifications to indicate the success or failure of the operation.
+3. **Filter Hook**:
+   - Defines a function `filterHook` used to modify the list filter model to include the gallery's criteria for filtering images.
 
-- **Other Operations**:
-  - The component defines an array `otherOperations`, which contains an object representing the operation to remove images from the gallery. This operation is displayed only when images are selected.
+4. **Image Removal**:
+   - Implements an `removeImages` function triggered when images are selected for removal from the gallery.
+     - Utilizes the `mutateRemoveGalleryImages` mutation to remove selected images from the gallery.
+     - Displays success or error toast messages based on the operation's outcome.
 
-- **Icons**:
-  - The component uses the `faMinus` icon from the FontAwesome library to represent the action of removing images from the gallery.
+5. **Other Operations**:
+   - Defines an array `otherOperations` containing additional operations like image removal from the gallery.
+     - Specifies text, onClick handler, display condition, post-refetch requirement, icon, and button variant for the operation.
+
+6. **Rendering**:
+   - Renders an `ImageList` component to display the list of images associated with the gallery.
+   - Passes necessary props to the `ImageList` component including filter hook, alteration query status, extra operations, and persistence settings.
+
+### Example Modification:
+
+Let's say you want to add a button to download all images in the gallery. Here's how you can modify the script:
+
+```typescript
+// Add a new function to handle downloading images
+async function downloadImages() {
+  try {
+    // Implement logic to download all images in the gallery
+    // Display a success toast message upon successful download
+    Toast.success(intl.formatMessage({ id: "toast.images_downloaded" }));
+  } catch (e) {
+    // Display an error toast message if download fails
+    Toast.error(intl.formatMessage({ id: "toast.download_failed" }));
+  }
+}
+
+// Add a new operation for downloading images to the `otherOperations` array
+const otherOperations = [
+  {
+    text: intl.formatMessage({ id: "actions.download_all_images" }),
+    onClick: downloadImages,
+    isDisplayed: () => true, // Display the download button always
+    postRefetch: false, // No need to refetch data after download
+    icon: faDownload, // Assuming you have imported faDownload from FontAwesome
+    buttonVariant: "primary", // Set button variant to primary
+  },
+];
+```
 
 ### Explanation
 
-This component essentially provides a way to view and manage images associated with a particular gallery, allowing users to filter, select, and perform operations on those images, such as removing them from the gallery.
+1. New Function:
+* Adds a new function downloadImages responsible for handling the download operation.
+2. New Operation:
+* Adds a new object to the otherOperations array for downloading images.
+Specifies text, onClick handler, display condition, post-refetch requirement, icon, and button variant for the operation.
+In this example, the download button is always displayed (isDisplayed returns true), and no data refetch is needed after download (postRefetch is false).
