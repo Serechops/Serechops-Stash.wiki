@@ -1,18 +1,37 @@
 ## `PathFilter.tsx`
 
-The `PathFilter` component is a React functional component responsible for rendering a filter interface for selecting a file path or directory path.
+This file contains a React functional component `PathFilter` used to filter paths based on user input or selection from a folder hierarchy. Here's an explanation of its structure and functionality:
 
-### Purpose:
-The purpose of the `PathFilter` component is to provide a user interface for selecting a file path or directory path based on certain filtering criteria. It receives a `Criterion` object representing the filtering criterion and allows users to input or select a path.
+1. **Imports**: The file imports necessary modules and components from React, react-bootstrap, and custom components like `FolderSelect`. It also imports `CriterionModifier` from the application's GraphQL-generated types and `ConfigurationContext` from a custom hook.
 
-### Props:
-1. `criterion`: A `Criterion<CriterionValue>` object representing the filtering criterion.
-2. `onValueChanged`: A callback function invoked when the value of the path is changed.
+2. **Props**:
+   - `criterion`: An object representing the path criterion to be filtered.
+   - `onValueChanged`: A function used to handle changes in the path value.
 
-### Functionality:
-- Renders either a `Form.Control` input field or a `FolderSelect` component based on the filtering criterion's modifier.
-- If the criterion's modifier indicates that it's using regex matching, it renders a text input field (`Form.Control`).
-- If the criterion's modifier allows selecting a path, it renders a `FolderSelect` component for selecting a directory path.
-- Handles value changes by invoking the `onValueChanged` callback with the updated path value.
+3. **PathFilter Component**:
+   - This component renders either a text input or a folder select component based on the criterion's modifier.
+   - If the modifier indicates a regex match (`CriterionModifier.MatchesRegex` or `CriterionModifier.NotMatchesRegex`), it renders a text input.
+   - Otherwise, it renders a `FolderSelect` component, allowing users to select a path from a folder hierarchy.
+   - The `FolderSelect` component is configured with properties like `currentDirectory`, `onChangeDirectory`, `collapsible`, `quotePath`, `hideError`, and `defaultDirectories`.
 
-The `PathFilter` component provides a convenient way for users to input or select file paths or directory paths based on filtering requirements, enhancing the filtering capabilities of the application.
+### Example Usage:
+
+```jsx
+import PathFilter from "./PathFilter";
+
+// Inside a React component
+const initialCriterion = {
+  // Initial path criterion object
+  value: "",
+  modifier: "Equals",
+};
+
+const handleValueChanged = (newValue) => {
+  console.log("New path value:", newValue);
+};
+
+<PathFilter criterion={initialCriterion} onValueChanged={handleValueChanged} />
+```
+
+### Explanation:
+This will render a path filter component that allows users to either input a path directly or select a path from a folder hierarchy. If the filter mode is set to regex, it will render a text input for entering a regex pattern to match paths.
