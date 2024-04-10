@@ -1,4 +1,4 @@
-### Explanation:
+## `persist‐volume.ts`
 
 The `persist-volume.ts` file contains a TypeScript class `PersistVolumePlugin` that serves as a plugin for the video.js library. This plugin enables the persistence of volume settings across sessions using the `localForage` library, which provides a simple API for persistent storage.
 
