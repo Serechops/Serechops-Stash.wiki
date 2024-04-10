@@ -1,4 +1,4 @@
-## GalleryFileInfoPanel.tsx
+## `GalleryFileInfoPanel.tsx`
 
 This file contains two React components: `FileInfoPanel` and `GalleryFileInfoPanel`.
 
