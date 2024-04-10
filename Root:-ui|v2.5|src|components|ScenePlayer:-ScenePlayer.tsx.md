@@ -1,4 +1,4 @@
-### `ScenePlayer.tsx`
+## `ScenePlayer.tsx`
 
 The `ScenePlayer.tsx` file contains a React functional component `ScenePlayer`, which is responsible for rendering and managing the video player interface. This component integrates with the video.js library and includes various features such as interactive controls, scene markers, captions, hotkeys, and more.
 
