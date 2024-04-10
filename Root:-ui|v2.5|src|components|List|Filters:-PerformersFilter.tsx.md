@@ -1,19 +1,40 @@
 ## `PerformersFilter.tsx`
 
-The `PerformersFilter` component is a React functional component responsible for filtering performers based on certain criteria.
+This file contains a React functional component `PerformersFilter` used to filter performers based on a search query. Here's an explanation of its structure and functionality:
 
-### Purpose:
-The purpose of the `PerformersFilter` component is to provide a user interface for selecting performers based on filtering criteria such as performer name or alias. It utilizes the `ObjectsFilter` component to render the filtering interface.
+1. **Imports**: The file imports necessary modules and components from React and other modules specific to the application.
 
-### Props:
-1. `criterion`: A `PerformersCriterion` object representing the filtering criterion for performers.
-2. `setCriterion`: A function used to set the performers criterion with updated values.
+2. **Props**:
+   - `criterion`: An object representing the performers criterion to be filtered.
+   - `setCriterion`: A function used to set the performers criterion.
 
-### Functionality:
-- Utilizes the `useFindPerformersQuery` hook from Apollo Client to fetch performers data based on the provided filtering query.
-- Implements a custom hook `usePerformerQuery` to handle performer query and sorting logic.
-- Renders the filtering interface using the `ObjectsFilter` component, passing the performer filtering criterion and the custom hook for fetching performer data.
-- Allows users to search for performers and select them based on the filtering criteria.
-- Enhances the filtering capabilities of the application by enabling users to filter and select performers efficiently.
+3. **`usePerformerQuery` Hook**:
+   - This custom hook utilizes the `useFindPerformersQuery` hook from GraphQL to fetch performers based on a search query.
+   - It takes a `query` parameter and returns the results of the query along with loading status.
+   - The results are sorted by relevance using the `sortByRelevance` function, which sorts performers based on their names and alias lists.
 
-The `PerformersFilter` component plays a crucial role in enabling users to filter and select performers, facilitating better organization and management of performer-related data within the application.
+4. **PerformersFilter Component**:
+   - This component utilizes the `ObjectsFilter` component to handle the filtering of performers.
+   - It passes the `criterion` and `setCriterion` props to the `ObjectsFilter` component along with the `usePerformerQuery` hook to fetch performers based on the provided query.
+
+### Example Usage:
+
+```jsx
+import PerformersFilter from "./PerformersFilter";
+
+// Inside a React component
+const initialCriterion = {
+  // Initial performers criterion object
+  value: { query: "", results: [] },
+  modifier: "Equals",
+};
+
+const handleSetCriterion = (newCriterion) => {
+  console.log("New performers criterion:", newCriterion);
+};
+
+<PerformersFilter criterion={initialCriterion} setCriterion={handleSetCriterion} />
+```
+
+### Explanation:
+This will render a performers filter component that allows users to search for performers based on a query. As the user types in the search field, the component will fetch relevant performers and display them in the results.
