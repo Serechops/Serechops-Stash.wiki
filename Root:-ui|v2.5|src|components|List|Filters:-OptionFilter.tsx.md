@@ -1,31 +1,47 @@
 ## `OptionFilter.tsx`
 
-The `OptionFilter` component is a React functional component responsible for rendering a filter interface for selecting a single option from a list of options.
+This file contains two React functional components: `OptionFilter` and `OptionListFilter`. These components are used to filter options based on user selection using radio buttons or checkboxes. Here's an explanation of their structures and functionalities:
 
-### Purpose:
-The purpose of the `OptionFilter` component is to provide a user interface for selecting a single option from a list of options. It receives a `Criterion` object representing the filtering criterion and allows users to select one option from the available options.
+1. **Imports**: The file imports necessary modules and components from React, react-bootstrap, and `cloneDeep` from lodash-es.
 
-### Props:
-1. `criterion`: A `Criterion<CriterionValue>` object representing the filtering criterion.
-2. `setCriterion`: A callback function to set the updated criterion after a selection is made.
+2. **Props**:
+   - `criterion`: An object representing the criterion for filtering options.
+   - `setCriterion`: A function used to set the updated criterion after user selection.
 
-### Functionality:
-- Renders a list of radio buttons, each representing an option from the available options.
-- Handles selection changes by updating the criterion object and invoking the `setCriterion` callback with the updated criterion.
+3. **OptionFilter Component**:
+   - This component renders radio buttons for each option in the `options` array of the criterion.
+   - Each radio button corresponds to a single option, and the user can select only one option at a time.
+   - The component tracks the selected option using the `criterion.value` property.
+   - When an option is selected, the `onSelect` function updates the criterion's value accordingly.
 
-## `OptionListFilter.tsx`
+4. **OptionListFilter Component**:
+   - This component renders checkboxes for each option in the `options` array of the criterion.
+   - Each checkbox corresponds to a single option, and the user can select multiple options.
+   - The component tracks the selected options using the `criterion.value` property, which is expected to be an array of strings.
+   - When an option is selected or deselected, the `onSelect` function updates the criterion's value accordingly.
 
-The `OptionListFilter` component is a React functional component responsible for rendering a filter interface for selecting multiple options from a list of options.
+### Example Usage:
 
-### Purpose:
-The purpose of the `OptionListFilter` component is to provide a user interface for selecting multiple options from a list of options. It receives a `Criterion` object representing the filtering criterion and allows users to select multiple options from the available options.
+```jsx
+import { OptionFilter, OptionListFilter } from "./OptionFilter";
 
-### Props:
-1. `criterion`: A `Criterion<CriterionValue>` object representing the filtering criterion.
-2. `setCriterion`: A callback function to set the updated criterion after selections are made.
+// Inside a React component
+const initialCriterion = {
+  // Initial criterion object
+  value: "",
+  modifier: "Equals",
+  criterionOption: {
+    options: ["Option 1", "Option 2", "Option 3"],
+  },
+};
 
-### Functionality:
-- Renders a list of checkboxes, each representing an option from the available options.
-- Handles selection changes by updating the criterion object and invoking the `setCriterion` callback with the updated criterion.
+const handleCriterionChange = (updatedCriterion) => {
+  console.log("Updated criterion:", updatedCriterion);
+};
 
-These components offer flexible and reusable interfaces for selecting single or multiple options from a list of options in various filtering scenarios.
+<OptionFilter criterion={initialCriterion} setCriterion={handleCriterionChange} />
+<OptionListFilter criterion={initialCriterion} setCriterion={handleCriterionChange} />
+```
+
+### Explanation:
+This will render two option filters: one with radio buttons (OptionFilter) and the other with checkboxes (OptionListFilter). Users can select options based on their preferences, and the selected options will be reflected in the updated criterion object passed to the setCriterion function.
