@@ -1,4 +1,4 @@
-## `Stash React Component Reference Wiki`
+## `Stash React Reference Wiki`
 
 #### `stash-dev/`
 1. [.dockerignore](https://github.com/Serechops/Serechops-Stash/wiki/Root:-.dockerignore)
