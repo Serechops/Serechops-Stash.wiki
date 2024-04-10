@@ -31,4 +31,9 @@
 1. [constants.ts](https://github.com/Serechops/Serechops-Stash/wiki/Root:-ui%7Cv2.5%7Csrc%7Ccomponents%7CDialogs%7CIdentifyDialog:-constants.ts)
 2. [FieldOptions.tsx](https://github.com/Serechops/Serechops-Stash/wiki/Root:-ui%7Cv2.5%7Csrc%7Ccomponents%7CDialogs%7CIdentifyDialog:-FieldOptions.tsx)
 3. [GenerateDialog.tsx](https://github.com/Serechops/Serechops-Stash/wiki/Root:-ui%7Cv2.5%7Csrc%7Ccomponents%7CDialogs:-GenerateDialog.tsx)
-4. [ReleaseNotesDialog.tsx](https://github.com/Serechops/Serechops-Stash/wiki/Root:-ui%7Cv2.5%7Csrc%7Ccomponents%7CDialogs:-ReleaseNotesDialog.tsx)
+4. [Options.tsx](https://github.com/Serechops/Serechops-Stash/wiki/Root:-ui%7Cv2.5%7Csrc%7Ccomponents%7CDialogs%7CIdentifyDialog:-Options.tsx)
+5. [ReleaseNotesDialog.tsx](https://github.com/Serechops/Serechops-Stash/wiki/Root:-ui%7Cv2.5%7Csrc%7Ccomponents%7CDialogs:-ReleaseNotesDialog.tsx)
+
+#### `stash-dev/ui/v2.5/src/components/Dialogs/IdentifyDialog`
+1. [Sources.tsx](https://github.com/Serechops/Serechops-Stash/wiki/Root:-ui%7Cv2.5%7Csrc%7Ccomponents%7CDialogs%7CIdentifyDialog:-Sources.tsx)
+2. [ThreeStateBoolean.tsx](https://github.com/Serechops/Serechops-Stash/wiki/Root:-ui%7Cv2.5%7Csrc%7Ccomponents%7CDialogs%7CIdentifyDialog:-ThreeStateBoolean.tsx)
