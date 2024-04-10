@@ -37,3 +37,5 @@ Let's say you want to add a button to close the modal at the bottom of the manua
 2. Close Button:
 * Added a close button with the text "Close".
 * Attached the onClose function as the onClick handler to close the modal when clicked.
+
+This modification adds a button to close the modal at the bottom of the manual, providing users with an additional option to dismiss the modal.
