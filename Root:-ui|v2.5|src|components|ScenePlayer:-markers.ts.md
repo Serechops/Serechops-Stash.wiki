@@ -1,4 +1,4 @@
-### Explanation:
+### `markers.ts`
 
 The `markers.ts` file contains a TypeScript class `MarkersPlugin` that serves as a plugin for the video.js library. This plugin allows for the creation and management of markers on the video progress bar. Each marker is associated with a specific time in the video.
 
