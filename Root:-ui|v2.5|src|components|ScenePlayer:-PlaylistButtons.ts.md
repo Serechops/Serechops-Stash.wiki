@@ -1,4 +1,4 @@
-### `PlaylistButtons.ts`
+## `PlaylistButtons.ts`
 
 The `PlaylistButtons.ts` file contains a TypeScript class `SkipButtonPlugin` that serves as a plugin for the video.js library. This plugin provides skip buttons for navigating between videos in a playlist. It also includes a custom button component `SkipButton` for each skip direction.
 
