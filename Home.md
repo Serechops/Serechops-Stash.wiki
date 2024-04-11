@@ -169,3 +169,17 @@
 3. [SceneFilenameParser.tsx](https://github.com/Serechops/Serechops-Stash/wiki/Root:-ui%7Cv2.5%7Csrc%7Ccomponents%7CSceneFilenameParser:-SceneFilenameParser.tsx#scenefilenameparsertsx)
 4. [SceneParserRow.tsx](https://github.com/Serechops/Serechops-Stash/wiki/Root:-ui%7Cv2.5%7Csrc%7Ccomponents%7CSceneFilenameParser:-SceneParserRow.tsx#sceneparserrowtsx)
 5. [ShowFields.tsx](https://github.com/Serechops/Serechops-Stash/wiki/Root:-ui%7Cv2.5%7Csrc%7Ccomponents%7CSceneFilenameParser:-ShowFields.tsx#showfieldstsx)
+
+#### `stash-dev/ui/v2.5/src/components/ScenePlayer`
+1. [big-buttons.ts](https://github.com/Serechops/Serechops-Stash/wiki/Root:-ui%7Cv2.5%7Csrc%7Ccomponents%7CScenePlayer:-big%E2%80%90buttons.ts#big-buttonsts)
+2. [live.ts](https://github.com/Serechops/Serechops-Stash/wiki/Root:-ui%7Cv2.5%7Csrc%7Ccomponents%7CScenePlayer:-live.ts#livets)
+3. [markers.ts](https://github.com/Serechops/Serechops-Stash/wiki/Root:-ui%7Cv2.5%7Csrc%7Ccomponents%7CScenePlayer:-markers.ts#markersts)
+4. [persist‐volume.ts](https://github.com/Serechops/Serechops-Stash/wiki/Root:-ui%7Cv2.5%7Csrc%7Ccomponents%7CScenePlayer:-persist%E2%80%90volume.ts#persistvolumets)
+5. [PlaylistButtons.ts](https://github.com/Serechops/Serechops-Stash/wiki/Root:-ui%7Cv2.5%7Csrc%7Ccomponents%7CScenePlayer:-PlaylistButtons.ts#playlistbuttonsts)
+6. [ScenePlayer.tsx](https://github.com/Serechops/Serechops-Stash/wiki/Root:-ui%7Cv2.5%7Csrc%7Ccomponents%7CScenePlayer:-ScenePlayer.tsx#sceneplayertsx)
+7. [ScenePlayerScrubber.tsx](https://github.com/Serechops/Serechops-Stash/wiki/Root:-ui%7Cv2.5%7Csrc%7Ccomponents%7CScenePlayer:-ScenePlayerScrubber.tsx#sceneplayerscrubbertsx)
+8. [source-selector.ts](https://github.com/Serechops/Serechops-Stash/wiki/Root:-ui%7Cv2.5%7Csrc%7Ccomponents%7CScenePlayer:-source%E2%80%90selector.ts#source-selectorts)
+9. [track-activity.ts](https://github.com/Serechops/Serechops-Stash/wiki/Root:-ui%7Cv2.5%7Csrc%7Ccomponents%7CScenePlayer:-track%E2%80%90activity.ts#track-activityts)
+10. [util.ts](https://github.com/Serechops/Serechops-Stash/wiki/Root:-ui%7Cv2.5%7Csrc%7Ccomponents%7CScenePlayer:-util.ts#utilts)
+11. [vrmode.ts](https://github.com/Serechops/Serechops-Stash/wiki/Root:-ui%7Cv2.5%7Csrc%7Ccomponents%7CScenePlayer:-vrmode.ts#vrmodets)
+12. [vtt-thumbnails.ts](https://github.com/Serechops/Serechops-Stash/wiki/Root:-ui%7Cv2.5%7Csrc%7Ccomponents%7CScenePlayer:-vtt%E2%80%90thumbnails.ts#vtt-thumbnailsts)
