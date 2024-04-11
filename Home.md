@@ -133,3 +133,14 @@
 5. [MovieRecommendationRow.tsx](https://github.com/Serechops/Serechops-Stash/wiki/Root:-ui%7Cv2.5%7Csrc%7Ccomponents%7CMovies:-MovieRecommendationRow.tsx#movierecommendationrowtsx)
 6. [Movies.tsx](https://github.com/Serechops/Serechops-Stash/wiki/Root:-ui%7Cv2.5%7Csrc%7Ccomponents%7CMovies:-Movies.tsx#moviestsx)
 7. [MovieSelect.tsx](https://github.com/Serechops/Serechops-Stash/wiki/Root:-ui%7Cv2.5%7Csrc%7Ccomponents%7CMovies:-MovieSelect.tsx#movieselecttsx)
+
+#### `stash-dev/ui/v2.5/src/components/Performers`
+1. [EditPerformersDialog.tsx](https://github.com/Serechops/Serechops-Stash/wiki/Root:-ui%7Cv2.5%7Csrc%7Ccomponents%7CPerformers:-EditPerformersDialog.tsx#editperformersdialogtsx)
+2. [GenderIcon.tsx](https://github.com/Serechops/Serechops-Stash/wiki/Root:-ui%7Cv2.5%7Csrc%7Ccomponents%7CPerformers:-GenderIcon.tsx#gendericontsx)
+3. [PerformerCard.tsx](https://github.com/Serechops/Serechops-Stash/wiki/Root:-ui%7Cv2.5%7Csrc%7Ccomponents%7CPerformers:-PerformerCard.tsx#performercardtsx)
+4. [PerformerCardGrid.tsx](https://github.com/Serechops/Serechops-Stash/wiki/Root:-ui%7Cv2.5%7Csrc%7Ccomponents%7CPerformers:-PerformerCardGrid.tsx#performercardgridtsx)
+5. [PerformerList.tsx](https://github.com/Serechops/Serechops-Stash/wiki/Root:-ui%7Cv2.5%7Csrc%7Ccomponents%7CPerformers:-PerformerList.tsx#performerlisttsx)
+6. [PerformerListTable.tsx](https://github.com/Serechops/Serechops-Stash/wiki/Root:-ui%7Cv2.5%7Csrc%7Ccomponents%7CPerformers:-PerformerListTable.tsx#performerlisttabletsx)
+7. [PerformerRecommendationRow.tsx](https://github.com/Serechops/Serechops-Stash/wiki/Root:-ui%7Cv2.5%7Csrc%7Ccomponents%7CPerformers:-PerformerRecommendationRow.tsx#performerrecommendationrowtsx)
+8. [Performers.tsx](https://github.com/Serechops/Serechops-Stash/wiki/Root:-ui%7Cv2.5%7Csrc%7Ccomponents%7CPerformers:-Performers.tsx#performerstsx)
+9. [PerformerSelect.tsx](https://github.com/Serechops/Serechops-Stash/wiki/Root:-ui%7Cv2.5%7Csrc%7Ccomponents%7CPerformers:-PerformerSelect.tsx#performerselecttsx)
