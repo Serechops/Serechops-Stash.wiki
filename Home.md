@@ -124,3 +124,12 @@
 16. [StudiosFilter.tsx](https://github.com/Serechops/Serechops-Stash/wiki/Root:-ui%7Cv2.5%7Csrc%7Ccomponents%7CList%7CFilters:-StudiosFilter.tsx#studiosfiltertsx)
 17. [TagsFilter.tsx](https://github.com/Serechops/Serechops-Stash/wiki/Root:-ui%7Cv2.5%7Csrc%7Ccomponents%7CList%7CFilters:-TagsFilter.tsx#tagsfiltertsx)
 18. [TimestampFilter.tsx](https://github.com/Serechops/Serechops-Stash/wiki/Root:-ui%7Cv2.5%7Csrc%7Ccomponents%7CList%7CFilters:-TimestampFilter.tsx#timestampfiltertsx)
+
+#### `stash-dev/ui/v2.5/src/components/Movies`
+1. [EditMoviesDialog.tsx](https://github.com/Serechops/Serechops-Stash/wiki/Root:-ui%7Cv2.5%7Csrc%7Ccomponents%7CMovies:-EditMoviesDialog.tsx#editmoviesdialogtsx)
+2. [MovieCard.tsx](https://github.com/Serechops/Serechops-Stash/wiki/Root:-ui%7Cv2.5%7Csrc%7Ccomponents%7CMovies:-MovieCard.tsx#moviecardtsx)
+3. [MovieCardGrid.tsx](https://github.com/Serechops/Serechops-Stash/wiki/Root:-ui%7Cv2.5%7Csrc%7Ccomponents%7CMovies:-MovieCardGrid.tsx#moviecardgridtsx)
+4. [MovieList.tsx](https://github.com/Serechops/Serechops-Stash/wiki/Root:-ui%7Cv2.5%7Csrc%7Ccomponents%7CMovies:-MovieList.tsx#movielisttsx)
+5. [MovieRecommendationRow.tsx](https://github.com/Serechops/Serechops-Stash/wiki/Root:-ui%7Cv2.5%7Csrc%7Ccomponents%7CMovies:-MovieRecommendationRow.tsx#movierecommendationrowtsx)
+6. [Movies.tsx](https://github.com/Serechops/Serechops-Stash/wiki/Root:-ui%7Cv2.5%7Csrc%7Ccomponents%7CMovies:-Movies.tsx#moviestsx)
+7. [MovieSelect.tsx](https://github.com/Serechops/Serechops-Stash/wiki/Root:-ui%7Cv2.5%7Csrc%7Ccomponents%7CMovies:-MovieSelect.tsx#movieselecttsx)
