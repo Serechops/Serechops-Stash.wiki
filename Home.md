@@ -86,3 +86,9 @@
 6. [ImageRecommendationRow.tsx](https://github.com/Serechops/Serechops-Stash/wiki/Root:-ui%7Cv2.5%7Csrc%7Ccomponents%7CImages:-ImageRecommendationRow.tsx#imagerecommendationrowtsx)
 7. [Images.tsx](https://github.com/Serechops/Serechops-Stash/wiki/Root:-ui%7Cv2.5%7Csrc%7Ccomponents%7CImages:-Images.tsx#imagestsx)
 8. [ImageWallItem.tsx](https://github.com/Serechops/Serechops-Stash/wiki/Root:-ui%7Cv2.5%7Csrc%7Ccomponents%7CImages:-ImageWallItem.tsx#imagewallitemtsx)
+
+#### `stash-dev/ui/v2.5/src/components/Images/ImageDetails`
+1. [Image.tsx](https://github.com/Serechops/Serechops-Stash/wiki/Root:-ui%7Cv2.5%7Csrc%7Ccomponents%7CImages%7CImageDetails:-Image.tsx#imagetsx)
+2. [Image.tsx](https://github.com/Serechops/Serechops-Stash/wiki/Root:-ui%7Cv2.5%7Csrc%7Ccomponents%7CImages%7CImageDetails:-Image.tsx#imagetsx)
+3. [ImageEditPanel.tsx](https://github.com/Serechops/Serechops-Stash/wiki/Root:-ui%7Cv2.5%7Csrc%7Ccomponents%7CImages%7CImageDetails:-ImageEditPanel.tsx#imageeditpaneltsx)
+4. [ImageFileInfoPanel.tsx](https://github.com/Serechops/Serechops-Stash/wiki/Root:-ui%7Cv2.5%7Csrc%7Ccomponents%7CImages%7CImageDetails:-ImageFileInfoPanel.tsx#imagefileinfopaneltsx)
