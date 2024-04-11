@@ -40,3 +40,10 @@
 3. [Options.tsx](https://github.com/Serechops/Serechops-Stash/wiki/Root:-ui%7Cv2.5%7Csrc%7Ccomponents%7CDialogs%7CIdentifyDialog:-Options.tsx)
 4. [Sources.tsx](https://github.com/Serechops/Serechops-Stash/wiki/Root:-ui%7Cv2.5%7Csrc%7Ccomponents%7CDialogs%7CIdentifyDialog:-Sources.tsx)
 5. [ThreeStateBoolean.tsx](https://github.com/Serechops/Serechops-Stash/wiki/Root:-ui%7Cv2.5%7Csrc%7Ccomponents%7CDialogs%7CIdentifyDialog:-ThreeStateBoolean.tsx)
+
+#### `stash-dev/ui/v2.5/src/components/FrontPage`
+1. []()
+2. []()
+3. []()
+4. []()
+5. []()
