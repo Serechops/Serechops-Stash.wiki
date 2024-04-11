@@ -134,6 +134,14 @@
 6. [Movies.tsx](https://github.com/Serechops/Serechops-Stash/wiki/Root:-ui%7Cv2.5%7Csrc%7Ccomponents%7CMovies:-Movies.tsx#moviestsx)
 7. [MovieSelect.tsx](https://github.com/Serechops/Serechops-Stash/wiki/Root:-ui%7Cv2.5%7Csrc%7Ccomponents%7CMovies:-MovieSelect.tsx#movieselecttsx)
 
+#### `stash-dev/ui/v2.5/src/components/Movies/MovieDetails`
+1. [MovieCreate.tsx](https://github.com/Serechops/Serechops-Stash/wiki/Root:-ui%7Cv2.5%7Csrc%7Ccomponents%7CMovies%7CMovieDetails:-MovieCreate.tsx#moviecreatetsx)
+2. [MovieDetailsPanel.tsx](https://github.com/Serechops/Serechops-Stash/wiki/Root:-ui%7Cv2.5%7Csrc%7Ccomponents%7CMovies%7CMovieDetails:-MovieDetailsPanel.tsx#moviedetailspaneltsx)
+3. [MovieEditPanel.tsx](https://github.com/Serechops/Serechops-Stash/wiki/Root:-ui%7Cv2.5%7Csrc%7Ccomponents%7CMovies%7CMovieDetails:-MovieEditPanel.tsx#movieeditpaneltsx)
+4. [Movie.tsx](https://github.com/Serechops/Serechops-Stash/wiki/Root:-ui%7Cv2.5%7Csrc%7Ccomponents%7CMovies%7CMovieDetails:-Movies.tsx#movietsx)
+5. [MovieScenesPanel.tsx](https://github.com/Serechops/Serechops-Stash/wiki/Root:-ui%7Cv2.5%7Csrc%7Ccomponents%7CMovies%7CMovieDetails:-MovieScenesPanel.tsx#moviescenespaneltsx)
+6. [MovieScrapeDialog.tsx](https://github.com/Serechops/Serechops-Stash/wiki/Root:-ui%7Cv2.5%7Csrc%7Ccomponents%7CMovies%7CMovieDetails:-MovieScrapeDialog.tsx#moviescrapedialogtsx)
+
 #### `stash-dev/ui/v2.5/src/components/Performers`
 1. [EditPerformersDialog.tsx](https://github.com/Serechops/Serechops-Stash/wiki/Root:-ui%7Cv2.5%7Csrc%7Ccomponents%7CPerformers:-EditPerformersDialog.tsx#editperformersdialogtsx)
 2. [GenderIcon.tsx](https://github.com/Serechops/Serechops-Stash/wiki/Root:-ui%7Cv2.5%7Csrc%7Ccomponents%7CPerformers:-GenderIcon.tsx#gendericontsx)
