@@ -159,3 +159,6 @@
 11. [PerformerScrapeModal.tsx](https://github.com/Serechops/Serechops-Stash/wiki/Root:-ui%7Cv2.5%7Csrc%7Ccomponents%7CPerformers%7CPerformerDetails:-PerformerScrapeModal.tsx#performerscrapemodaltsx)
 12. [PerformerStashBoxModal.tsx](https://github.com/Serechops/Serechops-Stash/wiki/Root:-ui%7Cv2.5%7Csrc%7Ccomponents%7CPerformers%7CPerformerDetails:-PerformerStashBoxModal.tsx#performerstashboxmodaltsx)
 13. [PerformerSubmitButton.tsx](https://github.com/Serechops/Serechops-Stash/wiki/Root:-ui%7Cv2.5%7Csrc%7Ccomponents%7CPerformers%7CPerformerDetails:-PerformerSubmitButton.tsx#performersubmitbuttontsx)
+
+#### `stash-dev/ui/v2.5/src/components/SceneDuplicateChecker`
+1. [SceneDuplicateChecker.tsx](https://github.com/Serechops/Serechops-Stash/wiki/Root:-ui%7Cv2.5%7Csrc%7Ccomponents%7CSceneDuplicateChecker:-SceneDuplicateChecker.tsx#sceneduplicatecheckertsx)
