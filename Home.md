@@ -162,3 +162,10 @@
 
 #### `stash-dev/ui/v2.5/src/components/SceneDuplicateChecker`
 1. [SceneDuplicateChecker.tsx](https://github.com/Serechops/Serechops-Stash/wiki/Root:-ui%7Cv2.5%7Csrc%7Ccomponents%7CSceneDuplicateChecker:-SceneDuplicateChecker.tsx#sceneduplicatecheckertsx)
+
+#### `stash-dev/ui/v2.5/src/components/SceneFilenameParser`
+1. [ParserField.ts](https://github.com/Serechops/Serechops-Stash/wiki/Root:-ui%7Cv2.5%7Csrc%7Ccomponents%7CSceneFilenameParser:-ParserField.ts#parserfieldts)
+2. [ParserInput.tsx](https://github.com/Serechops/Serechops-Stash/wiki/Root:-ui%7Cv2.5%7Csrc%7Ccomponents%7CSceneFilenameParser:-ParserInput.tsx#parserinputtsx)
+3. [SceneFilenameParser.tsx](https://github.com/Serechops/Serechops-Stash/wiki/Root:-ui%7Cv2.5%7Csrc%7Ccomponents%7CSceneFilenameParser:-SceneFilenameParser.tsx#scenefilenameparsertsx)
+4. [SceneParserRow.tsx](https://github.com/Serechops/Serechops-Stash/wiki/Root:-ui%7Cv2.5%7Csrc%7Ccomponents%7CSceneFilenameParser:-SceneParserRow.tsx#sceneparserrowtsx)
+5. [ShowFields.tsx](https://github.com/Serechops/Serechops-Stash/wiki/Root:-ui%7Cv2.5%7Csrc%7Ccomponents%7CSceneFilenameParser:-ShowFields.tsx#showfieldstsx)
