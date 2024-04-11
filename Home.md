@@ -183,3 +183,6 @@
 10. [util.ts](https://github.com/Serechops/Serechops-Stash/wiki/Root:-ui%7Cv2.5%7Csrc%7Ccomponents%7CScenePlayer:-util.ts#utilts)
 11. [vrmode.ts](https://github.com/Serechops/Serechops-Stash/wiki/Root:-ui%7Cv2.5%7Csrc%7Ccomponents%7CScenePlayer:-vrmode.ts#vrmodets)
 12. [vtt-thumbnails.ts](https://github.com/Serechops/Serechops-Stash/wiki/Root:-ui%7Cv2.5%7Csrc%7Ccomponents%7CScenePlayer:-vtt%E2%80%90thumbnails.ts#vtt-thumbnailsts)
+
+#### `stash-dev/ui/v2.5/src/components/Scenes`
+1. [Scenes.tsx](https://github.com/Serechops/Serechops-Stash/wiki/Root:-ui%7Cv2.5%7Csrc%7Ccomponents%7CScenes:-Scenes.tsx#scenestsx)
