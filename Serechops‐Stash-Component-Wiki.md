@@ -42,8 +42,6 @@
 5. [ThreeStateBoolean.tsx](https://github.com/Serechops/Serechops-Stash/wiki/Root:-ui%7Cv2.5%7Csrc%7Ccomponents%7CDialogs%7CIdentifyDialog:-ThreeStateBoolean.tsx)
 
 #### `stash-dev/ui/v2.5/src/components/FrontPage`
-1. []()
-2. []()
-3. []()
-4. []()
-5. []()
+1. [FrontPage.tsx](https://github.com/Serechops/Serechops-Stash/wiki/Root:-ui%7Cv2.5%7Csrc%7Ccomponents%7CFrontPage:-FrontPage.tsx#frontpagetsx)
+2. [FrontPageConfig.tsx](https://github.com/Serechops/Serechops-Stash/wiki/Root:-ui%7Cv2.5%7Csrc%7Ccomponents%7CFrontPage:-FrontPageConfig.tsx#frontpageconfigtsx)
+3. [RecommendationRow.tsx](https://github.com/Serechops/Serechops-Stash/wiki/Root:-ui%7Cv2.5%7Csrc%7Ccomponents%7CFrontPage:-RecommendationRow.tsx#recommendationrowtsx)
