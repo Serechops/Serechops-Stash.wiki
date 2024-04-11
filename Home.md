@@ -46,3 +46,16 @@
 2. [FrontPage.tsx](https://github.com/Serechops/Serechops-Stash/wiki/Root:-ui%7Cv2.5%7Csrc%7Ccomponents%7CFrontPage:-FrontPage.tsx#frontpagetsx)
 3. [FrontPageConfig.tsx](https://github.com/Serechops/Serechops-Stash/wiki/Root:-ui%7Cv2.5%7Csrc%7Ccomponents%7CFrontPage:-FrontPageConfig.tsx#frontpageconfigtsx)
 4. [RecommendationRow.tsx](https://github.com/Serechops/Serechops-Stash/wiki/Root:-ui%7Cv2.5%7Csrc%7Ccomponents%7CFrontPage:-RecommendationRow.tsx#recommendationrowtsx)
+
+#### `stash-dev/ui/v2.5/src/components/Galleries`
+1. [DeleteGalleriesDialog.tsx](https://github.com/Serechops/Serechops-Stash/wiki/Root:-ui%7Cv2.5%7Csrc%7Ccomponents%7CGalleries:-DeleteGalleriesDialog.tsx#deletegalleriesdialogtsx)
+2. [EditGalleriesDialog.tsx](https://github.com/Serechops/Serechops-Stash/wiki/Root:-ui%7Cv2.5%7Csrc%7Ccomponents%7CGalleries:-EditGalleriesDialog.tsx#editgalleriesdialogtsx)
+3. [Galleries.tsx](https://github.com/Serechops/Serechops-Stash/wiki/Root:-ui%7Cv2.5%7Csrc%7Ccomponents%7CGalleries:-Galleries.tsx#galleriestsx)
+4. [GalleryCard.tsx](https://github.com/Serechops/Serechops-Stash/wiki/Root:-ui%7Cv2.5%7Csrc%7Ccomponents%7CGalleries:-GalleryCard.tsx#gallerycardtsx)
+5. [GalleryGridCard.tsx](https://github.com/Serechops/Serechops-Stash/wiki/Root:-ui%7Cv2.5%7Csrc%7Ccomponents%7CGalleries:-GalleryGridCard.tsx#gallerygridcardtsx)
+6. [GalleryList.tsx](https://github.com/Serechops/Serechops-Stash/wiki/Root:-ui%7Cv2.5%7Csrc%7Ccomponents%7CGalleries:-GalleryList.tsx#gallerylisttsx)
+7. [GalleryListTable.tsx](https://github.com/Serechops/Serechops-Stash/wiki/Root:-ui%7Cv2.5%7Csrc%7Ccomponents%7CGalleries:-GalleryListTable.tsx#gallerylisttabletsx)
+8. [GalleryRecommendationRow.tsx](https://github.com/Serechops/Serechops-Stash/wiki/Root:-ui%7Cv2.5%7Csrc%7Ccomponents%7CGalleries:-GalleryRecommendationRow.tsx#galleryrecommendationrowtsx)
+9. [GallerySelect.tsx](https://github.com/Serechops/Serechops-Stash/wiki/Root:-ui%7Cv2.5%7Csrc%7Ccomponents%7CGalleries:-GallerySelect.tsx#galleryselecttsx)
+10. [GalleryViewer.tsx](https://github.com/Serechops/Serechops-Stash/wiki/Root:-ui%7Cv2.5%7Csrc%7Ccomponents%7CGalleries:-GalleryViewer.tsx#galleryviewertsx)
+11. [GalleryWallCard.tsx](https://github.com/Serechops/Serechops-Stash/wiki/Root:-ui%7Cv2.5%7Csrc%7Ccomponents%7CGalleries:-GalleryWallCard.tsx#gallerywallcardtsx)
