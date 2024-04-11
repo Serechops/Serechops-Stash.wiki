@@ -72,3 +72,7 @@
 9. [GalleryImagesPanel.tsx](https://github.com/Serechops/Serechops-Stash/wiki/Root:-ui%7Cv2.5%7Csrc%7Ccomponents%7CGalleries%7CGalleryDetails:-GalleryImagesPanel.tsx#galleryimagespaneltsx)
 10. [GalleryScenesPanel.tsx](https://github.com/Serechops/Serechops-Stash/wiki/Root:-ui%7Cv2.5%7Csrc%7Ccomponents%7CGalleries%7CGalleryDetails:-GalleryScenesPanel.tsx#galleryscenespaneltsx)
 11. [GalleryScrapeDialog.tsx](https://github.com/Serechops/Serechops-Stash/wiki/Root:-ui%7Cv2.5%7Csrc%7Ccomponents%7CGalleries%7CGalleryDetails:-GalleryScrapeDialog.tsx#galleryscrapedialogtsx)
+
+#### `stash-dev/ui/v2.5/src/components/Help`
+1. [context.tsx](https://github.com/Serechops/Serechops-Stash/wiki/Root:-ui%7Cv2.5%7Csrc%7Ccomponents%7CHelp:-context.tsx#contexttsx)
+2. [Manual.tsx](https://github.com/Serechops/Serechops-Stash/wiki/Root:-ui%7Cv2.5%7Csrc%7Ccomponents%7CHelp:-Manual.tsx#manualtsx)
