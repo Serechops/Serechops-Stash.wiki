@@ -89,6 +89,6 @@
 
 #### `stash-dev/ui/v2.5/src/components/Images/ImageDetails`
 1. [Image.tsx](https://github.com/Serechops/Serechops-Stash/wiki/Root:-ui%7Cv2.5%7Csrc%7Ccomponents%7CImages%7CImageDetails:-Image.tsx#imagetsx)
-2. [Image.tsx](https://github.com/Serechops/Serechops-Stash/wiki/Root:-ui%7Cv2.5%7Csrc%7Ccomponents%7CImages%7CImageDetails:-Image.tsx#imagetsx)
+2. [ImageDetailPanel.tsx](https://github.com/Serechops/Serechops-Stash/wiki/Root:-ui%7Cv2.5%7Csrc%7Ccomponents%7CImages%7CImageDetails:-ImageDetailPanel.tsx#imagedetailpaneltsx)
 3. [ImageEditPanel.tsx](https://github.com/Serechops/Serechops-Stash/wiki/Root:-ui%7Cv2.5%7Csrc%7Ccomponents%7CImages%7CImageDetails:-ImageEditPanel.tsx#imageeditpaneltsx)
 4. [ImageFileInfoPanel.tsx](https://github.com/Serechops/Serechops-Stash/wiki/Root:-ui%7Cv2.5%7Csrc%7Ccomponents%7CImages%7CImageDetails:-ImageFileInfoPanel.tsx#imagefileinfopaneltsx)
