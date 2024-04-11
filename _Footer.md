@@ -1,1 +1,1 @@
-# [Home](https://github.com/Serechops/Serechops-Stash/wiki/Serechops%E2%80%90Stash-Component-Wiki)
+# [Home](https://github.com/Serechops/Serechops-Stash/wiki)
