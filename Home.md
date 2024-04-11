@@ -144,3 +144,18 @@
 7. [PerformerRecommendationRow.tsx](https://github.com/Serechops/Serechops-Stash/wiki/Root:-ui%7Cv2.5%7Csrc%7Ccomponents%7CPerformers:-PerformerRecommendationRow.tsx#performerrecommendationrowtsx)
 8. [Performers.tsx](https://github.com/Serechops/Serechops-Stash/wiki/Root:-ui%7Cv2.5%7Csrc%7Ccomponents%7CPerformers:-Performers.tsx#performerstsx)
 9. [PerformerSelect.tsx](https://github.com/Serechops/Serechops-Stash/wiki/Root:-ui%7Cv2.5%7Csrc%7Ccomponents%7CPerformers:-PerformerSelect.tsx#performerselecttsx)
+
+#### `stash-dev/ui/v2.5/src/components/PerformerDetails`
+1. [Performer.tsx](https://github.com/Serechops/Serechops-Stash/wiki/Root:-ui%7Cv2.5%7Csrc%7Ccomponents%7CPerformers%7CPerformerDetails:-Performer.tsx#performertsx)
+2. [performerAppearsWithPanel.tsx](https://github.com/Serechops/Serechops-Stash/wiki/Root:-ui%7Cv2.5%7Csrc%7Ccomponents%7CPerformers%7CPerformerDetails:-performerAppearsWithPanel.tsx#performerappearswithpaneltsx)
+3. [PerformerCreate.tsx](https://github.com/Serechops/Serechops-Stash/wiki/Root:-ui%7Cv2.5%7Csrc%7Ccomponents%7CPerformers%7CPerformerDetails:-PerformerCreate.tsx#performercreatetsx)
+4. [PerformerDetailsPanel.tsx](https://github.com/Serechops/Serechops-Stash/wiki/Root:-ui%7Cv2.5%7Csrc%7Ccomponents%7CPerformers%7CPerformerDetails:-PerformerDetailsPanel.tsx#performerdetailspaneltsx)
+5. [PerformerEditPanel.tsx](https://github.com/Serechops/Serechops-Stash/wiki/Root:-ui%7Cv2.5%7Csrc%7Ccomponents%7CPerformers%7CPerformerDetails:-PerformerEditPanel.tsx#performereditpaneltsx)
+6. [PerformerGalleriesPanel.tsx](https://github.com/Serechops/Serechops-Stash/wiki/Root:-ui%7Cv2.5%7Csrc%7Ccomponents%7CPerformers%7CPerformerDetails:-PerformerGalleriesPanel.tsx#performergalleriespaneltsx)
+7. [PerformerImagesPanel.tsx](https://github.com/Serechops/Serechops-Stash/wiki/Root:-ui%7Cv2.5%7Csrc%7Ccomponents%7CPerformers%7CPerformerDetails:-PerformerImagesPanel.tsx#performerimagespaneltsx)
+8. [PerformerMoviesPanel.tsx](https://github.com/Serechops/Serechops-Stash/wiki/Root:-ui%7Cv2.5%7Csrc%7Ccomponents%7CPerformers%7CPerformerDetails:-PerformerMoviesPanel.tsx#performermoviespaneltsx)
+9. [PerformerScenesPanel.tsx](https://github.com/Serechops/Serechops-Stash/wiki/Root:-ui%7Cv2.5%7Csrc%7Ccomponents%7CPerformers%7CPerformerDetails:-PerformerScenesPanel.tsx#performerscenespaneltsx)
+10. [PerformerScrapeDialog.tsx](https://github.com/Serechops/Serechops-Stash/wiki/Root:-ui%7Cv2.5%7Csrc%7Ccomponents%7CPerformers%7CPerformerDetails:-PerformerScrapeDialog.tsx#performerscrapedialogtsx)
+11. [PerformerScrapeModal.tsx](https://github.com/Serechops/Serechops-Stash/wiki/Root:-ui%7Cv2.5%7Csrc%7Ccomponents%7CPerformers%7CPerformerDetails:-PerformerScrapeModal.tsx#performerscrapemodaltsx)
+12. [PerformerStashBoxModal.tsx](https://github.com/Serechops/Serechops-Stash/wiki/Root:-ui%7Cv2.5%7Csrc%7Ccomponents%7CPerformers%7CPerformerDetails:-PerformerStashBoxModal.tsx#performerstashboxmodaltsx)
+13. [PerformerSubmitButton.tsx](https://github.com/Serechops/Serechops-Stash/wiki/Root:-ui%7Cv2.5%7Csrc%7Ccomponents%7CPerformers%7CPerformerDetails:-PerformerSubmitButton.tsx#performersubmitbuttontsx)
